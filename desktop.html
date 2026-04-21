@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wanderlust - The Digital Curator of Fine Travel</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#114d5d",
+                        "surface-container": "#efeeea",
+                        "on-error-container": "#93000a",
+                        "primary-container": "#0f4c5c",
+                        "on-background": "#1b1c1a",
+                        "on-surface": "#1b1c1a",
+                        "secondary-container": "#c5e5f1",
+                        "surface-tint": "#306576",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#001f27",
+                        "surface-dim": "#dbdad6",
+                        "background": "#fbf9f5",
+                        "inverse-on-surface": "#f2f0ed",
+                        "surface": "#fbf9f5",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#87bbce",
+                        "primary-fixed-dim": "#9acee1",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#b6ebfe",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#eae8e4",
+                        "primary": "#003441",
+                        "surface-container-low": "#f5f3ef",
+                        "on-secondary-container": "#496771",
+                        "surface-variant": "#e4e2de",
+                        "on-tertiary-fixed": "#3b0a00",
+                        "inverse-primary": "#9acee1",
+                        "tertiary-fixed": "#ffdbd1",
+                        "inverse-surface": "#30312e",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#40484b",
+                        "secondary-fixed-dim": "#acccd7",
+                        "outline-variant": "#c0c8cb",
+                        "on-primary-fixed": "#001f28",
+                        "outline": "#70787c",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5d1500",
+                        "surface-bright": "#fbf9f5",
+                        "error-container": "#ffdad6",
+                        "secondary": "#45636d",
+                        "surface-container-highest": "#e4e2de",
+                        "on-tertiary-container": "#ff997b",
+                        "tertiary-container": "#802709",
+                        "secondary-fixed": "#c8e8f4",
+                        "on-tertiary-fixed-variant": "#81280a",
+                        "on-secondary-fixed-variant": "#2d4b55",
+                        "tertiary-fixed-dim": "#ffb59f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    "boxShadow": {
+                        "elegant": "0 8px 32px rgba(0, 52, 65, 0.08)",
+                        "heavy": "0 12px 48px rgba(0, 52, 65, 0.2)"
+                    },
+                    "backgroundImage": {
+                        'mesh-gradient': 'radial-gradient(at 40% 20%, hsla(193,100%,13%,0.05) 0px, transparent 50%), radial-gradient(at 80% 0%, hsla(193,100%,13%,0.03) 0px, transparent 50%), radial-gradient(at 0% 50%, hsla(193,100%,13%,0.05) 0px, transparent 50%)',
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-shadow-elegant {
+            text-shadow: 0 4px 24px rgba(0, 52, 65, 0.4);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-fixed selection:text-on-primary-fixed bg-mesh-gradient min-h-screen relative overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-8 py-4 bg-white/60 dark:bg-teal-950/60 backdrop-blur-2xl rounded-full mt-4 mx-auto max-w-7xl shadow-elegant border border-white/20">
+<div class="text-2xl font-bold italic font-serif text-teal-900 dark:text-teal-50">Wanderlust</div>
+<div class="hidden md:flex items-center space-x-8 font-serif italic text-lg tracking-tight">
+<a class="text-teal-900 dark:text-teal-50 border-b-2 border-teal-900 dark:border-teal-50 pb-1 hover:text-teal-900 dark:hover:text-teal-50 transition-colors duration-300" href="#">Destinations</a>
+<a class="text-teal-900/70 dark:text-teal-50/70 hover:text-teal-900 dark:hover:text-teal-50 transition-colors duration-300" href="#">Itineraries</a>
+<a class="text-teal-900/70 dark:text-teal-50/70 hover:text-teal-900 dark:hover:text-teal-50 transition-colors duration-300" href="#">Curated</a>
+<a class="text-teal-900/70 dark:text-teal-50/70 hover:text-teal-900 dark:hover:text-teal-50 transition-colors duration-300" href="#">About</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="hidden md:inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-label text-sm font-medium tracking-wide hover:scale-105 transition-transform duration-500 shadow-md">
+                Plan Your Journey
+            </button>
+<button class="md:hidden text-teal-900">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center justify-center pt-32 pb-20 px-4 md:px-12 lg:px-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full max-w-7xl mx-auto">
+<div class="lg:col-span-6 z-10 space-y-8">
+<div class="inline-block px-4 py-1.5 rounded-full bg-surface-container-lowest/60 backdrop-blur-2xl border border-white/40 shadow-elegant">
+<span class="font-label text-xs tracking-[0.1em] uppercase text-primary font-semibold">Editorial Edition</span>
+</div>
+<h1 class="font-headline italic text-primary text-6xl md:text-7xl lg:text-[80px] leading-[0.9] tracking-tight">
+                        The World,<br/>Reimagined.
+                    </h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                        Curated experiences for the discerning traveler. Discover bespoke itineraries that transcend the ordinary, crafted with an editorial eye.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="px-8 py-4 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-label text-sm uppercase tracking-wider hover:scale-105 transition-transform duration-500 shadow-heavy flex items-center justify-center gap-2">
+<span>Explore Curated Collections</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="px-8 py-4 rounded-full border border-primary text-primary font-label text-sm uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-colors duration-300 flex items-center justify-center">
+                            View Magazine
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-6 relative h-[600px] w-full hidden md:block">
+<!-- Asymmetrical Image Layout -->
+<div class="absolute top-0 right-0 w-3/4 h-4/5 rounded-[48px] overflow-hidden shadow-heavy z-10 transform translate-x-4 -translate-y-8">
+<img alt="Aerial view of a winding coastal road in Amalfi with dramatic cliffs and deep blue Mediterranean waters at golden hour" class="w-full h-full object-cover" data-alt="Aerial view of a winding coastal road in Amalfi with dramatic cliffs and deep blue Mediterranean waters at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBELWYMmsXl2YIYfrrpKHDoeYA-zXmRLDql5Ed_JINCHd0DjJS23MV5TJPmMQQpqy9JCrO8fVCJULl2nv6x0Y-wi8gx6Xc4bYgLEsXHF6SYQ1PrSli28lDvxXVYV_HvDG3CbAWToaLobemU0hU9B26TfhCC4C4RDN3Xtiqj7-y8P2xGeoYLyHV8kt4TAuG3QwaU_uBqMSEDhj1uE1xsSJU_vk5Ci1nxYG3SUz-eo4ao_9SIKJt3tdy7ZtkB0jSOYVsmp4GqIKUI7g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+</div>
+<div class="absolute bottom-0 left-0 w-3/5 h-2/3 rounded-[32px] overflow-hidden shadow-heavy z-20 border-4 border-background transform -translate-x-8 translate-y-8">
+<img alt="Close up architectural detail of a sunlit riad in Marrakech with intricate tile work and a small central pool" class="w-full h-full object-cover" data-alt="Close up architectural detail of a sunlit riad in Marrakech with intricate tile work and a small central pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPtoH8_kBdBg5bf6D1z18ualUkS1M_MoHBXTE8lhQSybwH9oSK0cTEOSgVjotvx2W0G_97v6nh-WCvhjoinQ_yky33vB-Y7XgcfHEX-9wSI6O0osd_yrYXrnco6nw8Whh8Z3f7KHMa_iV2ngMZSClsPu2iorYCwF05q4RYnqViQwhMyvKRBpH6StnPcC7Or_2AGF0Gl24Pgu971PWK3Y7t0vaPIoUYET3blazyaEmXg7NvUEL30P-QpVdjjezApwx55kJzBzhRAw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="py-24 px-4 md:px-12 bg-surface-container-low border-y border-outline-variant/15">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 divide-y md:divide-y-0 md:divide-x divide-outline-variant/15 text-center">
+<div class="flex flex-col items-center p-6">
+<span class="font-headline italic text-5xl text-primary mb-2">42</span>
+<span class="font-label text-sm tracking-[0.1em] uppercase text-on-surface-variant">Curated Regions</span>
+</div>
+<div class="flex flex-col items-center p-6">
+<span class="font-headline italic text-5xl text-primary mb-2">150+</span>
+<span class="font-label text-sm tracking-[0.1em] uppercase text-on-surface-variant">Bespoke Itineraries</span>
+</div>
+<div class="flex flex-col items-center p-6">
+<span class="font-headline italic text-5xl text-primary mb-2">12</span>
+<span class="font-label text-sm tracking-[0.1em] uppercase text-on-surface-variant">Editorial Maps</span>
+</div>
+</div>
+</section>
+<!-- Featured Destinations -->
+<section class="py-32 px-4 md:px-12 max-w-7xl mx-auto space-y-16">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8">
+<div>
+<span class="font-label text-xs tracking-[0.1em] uppercase text-primary font-semibold block mb-4">The Collection</span>
+<h2 class="font-headline italic text-4xl md:text-[48px] text-primary leading-tight">Featured Destinations</h2>
+</div>
+<button class="font-label text-sm uppercase tracking-wider text-primary border-b border-primary pb-1 hover:text-primary-container transition-colors flex items-center gap-2">
+                    View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[300px]">
+<!-- Card 1: Large -->
+<div class="md:col-span-8 row-span-2 group relative rounded-[48px] overflow-hidden shadow-elegant cursor-pointer">
+<img alt="Serene canals of Venice at dusk with a solitary gondola, warm glowing lanterns reflecting on the water" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Serene canals of Venice at dusk with a solitary gondola, warm glowing lanterns reflecting on the water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB575ZH_61hHkiScMmqMfLyOzZxRTV_EfWpc1kwBfR6g6I85tQexQM9O6W4JGWR33SMhwLMUumO1KNA1qJ9ZH7e6iO9QT0PfCjmWuCUo7E1JnntIe0OXjqbTrHwqH3Ou_V8wHf1O-1kIP5vRL3SUHZ498pYJYLxNOcn-w9ukY_1dkBWrt0xlDIYWSoIBlxBldYE7gtNNDsxjcwIMuqGNfJnv0MmpS1s2XZtMOzzJsvMYxICVjleUtHzfQCteRBY8EFdFnTlM1Qp9g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full">
+<span class="font-label text-xs tracking-[0.1em] uppercase text-surface-container-lowest/80 mb-3 block">Italy</span>
+<h3 class="font-headline italic text-4xl text-on-primary mb-4 text-shadow-elegant">Venetian Echoes</h3>
+<p class="font-body text-surface-container opacity-0 group-hover:opacity-100 transition-opacity duration-500 max-w-md transform translate-y-4 group-hover:translate-y-0">A hidden journey through the floating city's lesser-known sestieri.</p>
+</div>
+</div>
+<!-- Card 2: Small -->
+<div class="md:col-span-4 row-span-1 group relative rounded-[32px] overflow-hidden shadow-elegant cursor-pointer">
+<img alt="Minimalist Zen garden in Kyoto with raked gravel and autumn maple leaves in soft diffused morning light" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist Zen garden in Kyoto with raked gravel and autumn maple leaves in soft diffused morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Fc5zNv6lNd-HZjQVw0M_vzgNKa8I7ijZmcHyxx4f3sG3YqLIvytrzZdaikNsYqNE0PF01xudAAM4oZRwnD55DUoiIwRMFh6Ma7YGx6SSZHn1wviQBDV58ZVRqjzlqg8tGSUhmDqqBEGqkI0O0Karwix5ga99pi0iMHJyM0uLN2Nq6CrR0FtWw69DJbczN4tfXNBdTTADb14VkIsphxnXEDsL4rr6lVZkcrk_Juf_c4Ia9Yg20neE8tclYQ5MgiTtHFr3D-9ZVQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="font-label text-xs tracking-[0.1em] uppercase text-surface-container-lowest/80 mb-2 block">Japan</span>
+<h3 class="font-headline italic text-2xl text-on-primary text-shadow-elegant">Kyoto Serenity</h3>
+</div>
+</div>
+<!-- Card 3: Small -->
+<div class="md:col-span-4 row-span-1 group relative rounded-[32px] overflow-hidden shadow-elegant cursor-pointer">
+<img alt="Cobblestone streets of London bathed in mist with vintage streetlamps illuminating red brick facades" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Cobblestone streets of London bathed in mist with vintage streetlamps illuminating red brick facades" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfXB0feNZiCVzMDtlKltsd7sqhXX16qopeRCvWgL4XfNbuHFicJHuZv1IyCSdIOnc3_Kxmt_VUH03Zur37eAH6mYPyueJpRkpchhgbykxfcG0ZJMNHNcdFbRKqGvPR6CBtYadhW_5ozBQdU_CtWyXix1PE8Xzl6e_uEVikMrkKM0D_KyfELqJd7QUO1XHV6Wq-ozk3AqA9Zy4zWLgyZs3vTjSGAtexUU6FD3AHFPVZmh6LrTcTWEqgzrpsEgHD2LKUhqkX6OtzVw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<span class="font-label text-xs tracking-[0.1em] uppercase text-surface-container-lowest/80 mb-2 block">UK</span>
+<h3 class="font-headline italic text-2xl text-on-primary text-shadow-elegant">London Fog</h3>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-50 dark:bg-teal-950 text-teal-900 dark:text-teal-50 font-serif text-base leading-relaxed full-width pt-20 pb-12 w-full flex flex-col items-center justify-center space-y-8 px-12 border-t border-teal-900/10 tonal shift from background flat no shadows fade-in transition-opacity duration-700">
+<div class="text-3xl font-bold italic font-serif text-teal-900 dark:text-teal-50 mb-4">Wanderlust</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8">
+<a class="text-teal-900/60 dark:text-teal-50/60 hover:text-teal-900 dark:hover:text-teal-50 transition-all" href="#">Privacy Policy</a>
+<a class="text-teal-900/60 dark:text-teal-50/60 hover:text-teal-900 dark:hover:text-teal-50 transition-all" href="#">Terms of Service</a>
+<a class="text-teal-900/60 dark:text-teal-50/60 hover:text-teal-900 dark:hover:text-teal-50 transition-all" href="#">Press Kit</a>
+<a class="text-teal-900/60 dark:text-teal-50/60 hover:text-teal-900 dark:hover:text-teal-50 transition-all" href="#">Contact</a>
+</div>
+<p class="text-sm text-teal-900/60 dark:text-teal-50/60">© 2024 Wanderlust. The Digital Curator of Fine Travel.</p>
+</footer>
+</body></html>
